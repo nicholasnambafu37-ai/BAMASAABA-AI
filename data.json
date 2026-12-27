@@ -1,0 +1,798 @@
+{
+  "name": "BAMASAABA AI v1",
+  "creator": "Nick Script",
+  "pairs": [
+    {
+      "en": "Food",
+      "lugisu": "bilyo"
+    },
+    {
+      "en": "Water",
+      "lugisu": "kametsi"
+    },
+    {
+      "en": "I am hungry",
+      "lugisu": "itsala ili uhundya"
+    },
+    {
+      "en": "I am thirsty",
+      "lugisu": "bulesa buli uhundya"
+    },
+    {
+      "en": "I want food",
+      "lugisu": "ingana bilyo"
+    },
+    {
+      "en": "I want water",
+      "lugisu": "ingana kametsi"
+    },
+    {
+      "en": "Eat",
+      "lugisu": "lya"
+    },
+    {
+      "en": "Drink",
+      "lugisu": "nywa"
+    },
+    {
+      "en": "Rice",
+      "lugisu": "kumucele"
+    },
+    {
+      "en": "Matooke",
+      "lugisu": "kamatoore"
+    },
+    {
+      "en": "Posho",
+      "lugisu": "busiima"
+    },
+    {
+      "en": "Beans",
+      "lugisu": "nabutama"
+    },
+    {
+      "en": "Meat",
+      "lugisu": "inyama"
+    },
+    {
+      "en": "Chicken",
+      "lugisu": "ingokho"
+    },
+    {
+      "en": "Fish",
+      "lugisu": "inyeni"
+    },
+    {
+      "en": "Eggs",
+      "lugisu": "kamachi"
+    },
+    {
+      "en": "Bread",
+      "lugisu": "kumugati"
+    },
+    {
+      "en": "Tea",
+      "lugisu": "chai"
+    },
+    {
+      "en": "Milk",
+      "lugisu": "kamabele"
+    },
+    {
+      "en": "Sugar",
+      "lugisu": "sukali"
+    },
+    {
+      "en": "Salt",
+      "lugisu": "chumbi"
+    },
+    {
+      "en": "Delicious",
+      "lugisu": "byakhile"
+    },
+    {
+      "en": "This food is good",
+      "lugisu": "bilyo bi bilayi"
+    },
+    {
+      "en": "Thank you for the food",
+      "lugisu": "wanyala bilyo"
+    },
+    {
+      "en": "House",
+      "lugisu": "itsu"
+    },
+    {
+      "en": "My house",
+      "lugisu": "itsu yase"
+    },
+    {
+      "en": "Room",
+      "lugisu": "shisenge"
+    },
+    {
+      "en": "Bed",
+      "lugisu": "bulili"
+    },
+    {
+      "en": "Table",
+      "lugisu": "imetsa"
+    },
+    {
+      "en": "Chair",
+      "lugisu": "indebe"
+    },
+    {
+      "en": "Door",
+      "lugisu": "ulutsi"
+    },
+    {
+      "en": "Window",
+      "lugisu": "lidinisa"
+    },
+    {
+      "en": "Kitchen",
+      "lugisu": "lifumbilo"
+    },
+    {
+      "en": "Bathroom",
+      "lugisu": "shisagati"
+    },
+    {
+      "en": "Come in",
+      "lugisu": "ingila"
+    },
+    {
+      "en": "Sit down",
+      "lugisu": "ikhala asi"
+    },
+    {
+      "en": "Welcome, sit",
+      "lugisu": "nakhwinyayile,ikhala asi"
+    },
+    {
+      "en": "Where is the toilet?",
+      "lugisu": "khayu khaliwa"
+    },
+    {
+      "en": "It is here",
+      "lugisu": "shiliwano"
+    },
+    {
+      "en": "It is there",
+      "lugisu": "shili iyo"
+    },
+    {
+      "en": "Market",
+      "lugisu": "khatale"
+    },
+    {
+      "en": "I am going to the market",
+      "lugisu": "indikhutsya mukhatale"
+    },
+    {
+      "en": "How much is this?",
+      "lugisu": "eshi shili silingi tsenga"
+    },
+    {
+      "en": "It is expensive",
+      "lugisu": "Shee beyi ingali"
+    },
+    {
+      "en": "It is cheap",
+      "lugisu": "shee beyi indini"
+    },
+    {
+      "en": "Reduce the price",
+      "lugisu": "shendesaho ibeyi"
+    },
+    {
+      "en": "I want to buy",
+      "lugisu": "ingana khukula"
+    },
+    {
+      "en": "I want to sell",
+      "lugisu": "ingana khukulisa"
+    },
+    {
+      "en": "Money",
+      "lugisu": "silingi"
+    },
+    {
+      "en": "How much money?",
+      "lugisu": "silingi tsenga"
+    },
+    {
+      "en": "Give me",
+      "lugisu": "mbekho"
+    },
+    {
+      "en": "Take this",
+      "lugisu": "yila eshishi"
+    },
+    {
+      "en": "This is mine",
+      "lugisu": "eeshi ishange"
+    },
+    {
+      "en": "This is yours",
+      "lugisu": "eeshi ishowo"
+    },
+    {
+      "en": "Tomatoes",
+      "lugisu": "tsinyanya"
+    },
+    {
+      "en": "Onions",
+      "lugisu": "bitungulu"
+    },
+    {
+      "en": "Potatoes",
+      "lugisu": "kamapondi"
+    },
+    {
+      "en": "Cassava",
+      "lugisu": "mwoko"
+    },
+    {
+      "en": "Bananas",
+      "lugisu": "kamamwa"
+    },
+    {
+      "en": "Maize",
+      "lugisu": "nabukubo"
+    },
+    {
+      "en": "Shop",
+      "lugisu": "liduka"
+    },
+    {
+      "en": "Shopkeeper",
+      "lugisu": "umululisi we liduka"
+    },
+    {
+      "en": "Where is the shop?",
+      "lugisu": "liduka Lili wayena"
+    },
+    {
+      "en": "Open",
+      "lugisu": "ikula"
+    },
+    {
+      "en": "Closed",
+      "lugisu": "akhwikale"
+    },
+    {
+      "en": "Today",
+      "lugisu": "shalelo"
+    },
+    {
+      "en": "Tomorrow",
+      "lugisu": "kumukamba"
+    },
+    {
+      "en": "Yesterday",
+      "lugisu": "ingolobe"
+    },
+    {
+      "en": "Now",
+      "lugisu": "sayi"
+    },
+    {
+      "en": "Later",
+      "lugisu": "khale"
+    },
+    {
+      "en": "In the morning",
+      "lugisu": "kumutikhinyi"
+    },
+    {
+      "en": "In the evening",
+      "lugisu": "angolobe"
+    },
+    {
+      "en": "How much is rice?",
+      "lugisu": "kumucele silingi tsenga"
+    },
+    {
+      "en": "How much is sugar?",
+      "lugisu": "sukali silingi tsenga"
+    },
+    {
+      "en": "How much is salt?",
+      "lugisu": "chumbi silingi tsenga"
+    },
+    {
+      "en": "I have no money",
+      "lugisu": "indi ni silingi tawe"
+    },
+    {
+      "en": "I have money",
+      "lugisu": "indi ni silingi"
+    },
+    {
+      "en": "Please give me change",
+      "lugisu": "mbekho tsiramirekho"
+    },
+    {
+      "en": "Thank you, I will come again",
+      "lugisu": "wanyala ,inakobola lundi"
+    },
+    {
+      "en": "Goodbye, see you at the market",
+      "lugisu": "khubonane lundi mukhatale"
+    },
+    {
+      "en": "Body",
+      "lugisu": "kumubili"
+    },
+    {
+      "en": "Head",
+      "lugisu": "kumurwe"
+    },
+    {
+      "en": "Eye",
+      "lugisu": "imoni"
+    },
+    {
+      "en": "Eyes",
+      "lugisu": "tsimoni"
+    },
+    {
+      "en": "Ear",
+      "lugisu": "liru"
+    },
+    {
+      "en": "Nose",
+      "lugisu": "kamolu"
+    },
+    {
+      "en": "Mouth",
+      "lugisu": "kumunwa"
+    },
+    {
+      "en": "Teeth",
+      "lugisu": "kameno"
+    },
+    {
+      "en": "Hand",
+      "lugisu": "kumukhono"
+    },
+    {
+      "en": "Leg",
+      "lugisu": "shikele"
+    },
+    {
+      "en": "Foot",
+      "lugisu": "shikele"
+    },
+    {
+      "en": "Stomach",
+      "lugisu": "inda"
+    },
+    {
+      "en": "Heart",
+      "lugisu": "kumiyo"
+    },
+    {
+      "en": "Back",
+      "lugisu": "kumukongo"
+    },
+    {
+      "en": "I am sick",
+      "lugisu": "indimulwale"
+    },
+    {
+      "en": "I have a headache",
+      "lugisu": "kumurwe kuli ukhundanya"
+    },
+    {
+      "en": "I have a stomach ache",
+      "lugisu": "inda ili ukhuziina"
+    },
+    {
+      "en": "I have fever",
+      "lugisu": "indimo khubila"
+    },
+    {
+      "en": "I have a cough",
+      "lugisu": "indi ni shikhololo"
+    },
+    {
+      "en": "I have a cold",
+      "lugisu": "indimo khunyira"
+    },
+    {
+      "en": "My head hurts",
+      "lugisu": "kumurwe kukhunziina"
+    },
+    {
+      "en": "My stomach hurts",
+      "lugisu": "inda yange ili ukhunziina"
+    },
+    {
+      "en": "I need medicine",
+      "lugisu": "ingana kamalesi"
+    },
+    {
+      "en": "I need a doctor",
+      "lugisu": "ingana umusawo"
+    },
+    {
+      "en": "Where is the hospital?",
+      "lugisu": "lidwalilo Lili wa"
+    },
+    {
+      "en": "I am tired",
+      "lugisu": "nalilwe"
+    },
+    {
+      "en": "I am fine",
+      "lugisu": "indi umulayi"
+    },
+    {
+      "en": "I am happy",
+      "lugisu": "nasanyukhile"
+    },
+    {
+      "en": "I am sad",
+      "lugisu": "nakhusanyukha tawe"
+    },
+    {
+      "en": "I am angry",
+      "lugisu": "indi ukhwiwulila busungu"
+    },
+    {
+      "en": "Don't worry",
+      "lugisu": "ukhafayo taa"
+    },
+    {
+      "en": "It will be fine",
+      "lugisu": "shina terera"
+    },
+    {
+      "en": "I love you",
+      "lugisu": "ni ngukana"
+    },
+    {
+      "en": "I miss you",
+      "lugisu": "ni ngukhumba"
+    },
+    {
+      "en": "Please help me",
+      "lugisu": "njetekho"
+    },
+    {
+      "en": "Thank you for helping me",
+      "lugisu": "wanyala ukhunjeta kho"
+    },
+    {
+      "en": "Sleep",
+      "lugisu": "Kona"
+    },
+    {
+      "en": "I want to sleep",
+      "lugisu": "ingana khukona"
+    },
+    {
+      "en": "Wake up",
+      "lugisu": "inyukha"
+    },
+    {
+      "en": "Good night, sleep well",
+      "lugisu": "Kona bulayi"
+    },
+    {
+      "en": "Where are you going?",
+      "lugisu": "ulikhutsya wayena"
+    },
+    {
+      "en": "I am going home",
+      "lugisu": "indikhutsya Ingo"
+    },
+    {
+      "en": "I am going to Mbale",
+      "lugisu": "indikhutsya imbale"
+    },
+    {
+      "en": "I am going to Kampala",
+      "lugisu": "indikhutsya IKampala"
+    },
+    {
+      "en": "Where do you come from?",
+      "lugisu": "wamila wayena"
+    },
+    {
+      "en": "I come from Mbale",
+      "lugisu": "Namila imbale"
+    },
+    {
+      "en": "Road",
+      "lugisu": "lugudo"
+    },
+    {
+      "en": "Car",
+      "lugisu": "imotokha"
+    },
+    {
+      "en": "Taxi",
+      "lugisu": "itaxi"
+    },
+    {
+      "en": "Boda boda",
+      "lugisu": "Boda Boda"
+    },
+    {
+      "en": "Bus",
+      "lugisu": "ibasi"
+    },
+    {
+      "en": "Stop here",
+      "lugisu": "akama wo"
+    },
+    {
+      "en": "Go straight",
+      "lugisu": "tsya iburangisi"
+    },
+    {
+      "en": "Turn left",
+      "lugisu": "Shukha khumunyeletsi"
+    },
+    {
+      "en": "Turn right",
+      "lugisu": "Shukha kumulayi"
+    },
+    {
+      "en": "It is far",
+      "lugisu": "akhuleyi"
+    },
+    {
+      "en": "It is near",
+      "lugisu": "akhwimbi"
+    },
+    {
+      "en": "How far is it?",
+      "lugisu": "aleyi alengana aryena"
+    },
+    {
+      "en": "Wait for me",
+      "lugisu": "nindekho"
+    },
+    {
+      "en": "Let's go",
+      "lugisu": "itsya khutsye"
+    },
+    {
+      "en": "Come here",
+      "lugisu": "itsa ano"
+    },
+    {
+      "en": "Go there",
+      "lugisu": "tsya awo"
+    },
+    {
+      "en": "Work",
+      "lugisu": "kumulimo"
+    },
+    {
+      "en": "My work",
+      "lugisu": "kumulimo kwange"
+    },
+    {
+      "en": "I am going to work",
+      "lugisu": "indikhutsya khuramba"
+    },
+    {
+      "en": "I am working",
+      "lugisu": "indikhuramba"
+    },
+    {
+      "en": "What work do you do?",
+      "lugisu": "uramba mulimo shina"
+    },
+    {
+      "en": "I am a teacher",
+      "lugisu": "indi umusomesa"
+    },
+    {
+      "en": "I am a farmer",
+      "lugisu": "indi umulimi"
+    },
+    {
+      "en": "I am a business person",
+      "lugisu": "indi uwa businessi"
+    },
+    {
+      "en": "School",
+      "lugisu": "lisomelo"
+    },
+    {
+      "en": "I am going to school",
+      "lugisu": "indikhutsya isomelo"
+    },
+    {
+      "en": "Church",
+      "lugisu": "kanisa"
+    },
+    {
+      "en": "I am going to church",
+      "lugisu": "indukhutsya my kanisa"
+    },
+    {
+      "en": "Mosque",
+      "lugisu": "kumusikiti"
+    },
+    {
+      "en": "Where is the toilet?",
+      "lugisu": "ishilo shiliwa"
+    },
+    {
+      "en": "Where is the road?",
+      "lugisu": "lugudo luliwa"
+    },
+    {
+      "en": "Please show me the way",
+      "lugisu": "nzokesekho itsila"
+    },
+    {
+      "en": "Thank you, I have arrived",
+      "lugisu": "wanyala,nolele"
+    },
+    {
+      "en": "See you on the road",
+      "lugisu": "khubonane khulugudo"
+    },
+    {
+      "en": "Hello, how are you?",
+      "lugisu": "mulembe,uryena"
+    },
+    {
+      "en": "I am fine, and you?",
+      "lugisu": "indi umulayi"
+    },
+    {
+      "en": "What is your name?",
+      "lugisu": "lisiina lyowo bari nanu"
+    },
+    {
+      "en": "My name is...",
+      "lugisu": "lisiina Lyange bari......"
+    },
+    {
+      "en": "Where do you live?",
+      "lugisu": "umenya wayena"
+    },
+    {
+      "en": "I live in Mbale",
+      "lugisu": "imenya imbale"
+    },
+    {
+      "en": "How is your family?",
+      "lugisu": "bengo baryena"
+    },
+    {
+      "en": "My family is fine",
+      "lugisu": "bengo Bali balayi"
+    },
+    {
+      "en": "Have you eaten?",
+      "lugisu": "walile bilyo"
+    },
+    {
+      "en": "Yes, I have eaten",
+      "lugisu": "Ehhh, nalile bilyo"
+    },
+    {
+      "en": "No, I have not eaten",
+      "lugisu": "tawe, nakhulya bilyo tawe"
+    },
+    {
+      "en": "Do you want food?",
+      "lugisu": "ukana bilyo"
+    },
+    {
+      "en": "Yes, I want food",
+      "lugisu": "ehhh ingana bilyo"
+    },
+    {
+      "en": "Do you want water?",
+      "lugisu": "ukana kametsi"
+    },
+    {
+      "en": "Yes, give me water",
+      "lugisu": "ehhh, mbe kametsi"
+    },
+    {
+      "en": "It is 5000",
+      "lugisu": "shili silingi tsingumi tsirano"
+    },
+    {
+      "en": "It is too expensive",
+      "lugisu": "shee beyi ingali"
+    },
+    {
+      "en": "Okay, I will buy it",
+      "lugisu": "kale , inashikula"
+    },
+    {
+      "en": "Thank you very much",
+      "lugisu": "wanyala nabi"
+    },
+    {
+      "en": "Where are you going?",
+      "lugisu": "uli kutsya wayena"
+    },
+    {
+      "en": "I am going home",
+      "lugisu": "indi khutsya ingo"
+    },
+    {
+      "en": "Come, let's go together",
+      "lugisu": "itsa khutsile atwela"
+    },
+    {
+      "en": "Okay, let's go",
+      "lugisu": "kale ,khakhutsye"
+    },
+    {
+      "en": "I am tired, I want to rest",
+      "lugisu": "ingana khuwolakakho"
+    },
+    {
+      "en": "Okay, rest well",
+      "lugisu": "kale ,wolakakho bulayi"
+    },
+    {
+      "en": "I am sick",
+      "lugisu": "indi mulwale"
+    },
+    {
+      "en": "Go to the hospital",
+      "lugisu": "nutsye mwidwalilo"
+    },
+    {
+      "en": "Okay, I will go",
+      "lugisu": "kale inatsya"
+    },
+    {
+      "en": "Don't worry, you will be fine",
+      "lugisu": "ukhafayo tawe , una terera"
+    },
+    {
+      "en": "What are you doing?",
+      "lugisu": "ulikhukhola shiina"
+    },
+    {
+      "en": "I am working",
+      "lugisu": "indi khuramba"
+    },
+    {
+      "en": "Good work",
+      "lugisu": "kumulimo kumulayi"
+    },
+    {
+      "en": "Thank you",
+      "lugisu": "wanyala"
+    },
+    {
+      "en": "See you tomorrow",
+      "lugisu": "khubonane kumukamba"
+    },
+    {
+      "en": "Yes, see you tomorrow",
+      "lugisu": "kale khubonane kumukamba"
+    },
+    {
+      "en": "Goodbye, God bless you",
+      "lugisu": "wele akhwongele tsingabi"
+    },
+    {
+      "en": "Goodbye, travel well",
+      "lugisu": "kenda bulayi"
+    },
+    {
+      "en": "I love you too",
+      "lugisu": "Ninase ningukana"
+    }
+  ]
+}

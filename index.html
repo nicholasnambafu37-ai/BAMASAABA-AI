@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAMASAABA AI</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#0f3d2e;color:white;text-align:center}
+
+/* SPLASH - FULL SCREEN */
+#splash{
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  z-index:999;background:#0f3d2e;
+  display:flex;align-items:center;justify-content:center;
+}
+#splash img{width:100%;height:100%;object-fit:cover}
+
+/* MAIN APP - hidden until splash finishes */
+#app{display:none;padding:20px}
+#app img{width:120px;border-radius:25px;margin-top:10px}
+input{width:90%;padding:14px;border-radius:12px;border:none;font-size:16px;margin-top:15px}
+button{padding:14px 22px;border-radius:12px;background:#f5c518;border:none;font-weight:bold;margin-top:10px}
+#out{background:white;color:black;padding:15px;border-radius:12px;margin-top:15px;min-height:50px}
+small{color:#f5c518}
+</style>
+</head>
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+  <img src="Splash.jpg" alt="BAMASAABA AI">
+</div>
+
+<!-- MAIN APP -->
+<div id="app">
+  <img src="Icon.jpg">
+  <h1>BAMASAABA AI</h1>
+  <p>Lugisu - English Translator</p>
+  <input id="q" placeholder="Type English... e.g. How are you?">
+  <br><button onclick="ask()">Translate</button>
+  <div id="out">BAMASAABA AI will answer here...</div>
+  <p><small>Created by Nick Script</small></p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+<script src="app.js"></script>
+<script>
+// Show splash 2.5 seconds, then show app
+setTimeout(()=>{
+  document.getElementById("splash").style.display="none";
+  document.getElementById("app").style.display="block";
+}, 2500);
+</script>
+</body>
+</html>
